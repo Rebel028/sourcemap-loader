@@ -2,11 +2,13 @@ name: Release
 
 # Trigger only when the VERSION file is updated on the master branch.
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
     paths:
       - VERSION
+      - .github/
 
 jobs:
   build-and-push:

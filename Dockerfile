@@ -19,7 +19,7 @@ RUN GOARCH=${TARGETARCH:-amd64} go build \
     -trimpath \
     -ldflags="-s -w" \
     -o /out/sourcemap-loader \
-    ./cmd/server
+    ./cmd/
 
 # Pre-create /data with nonroot ownership (uid/gid 65532 = distroless nonroot)
 # so the runtime container can write to it without an external volume.
